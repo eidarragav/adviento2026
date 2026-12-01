@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel · Un diciembre para ti</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="admin">
+<main>
+  <section id="login" class="panel login">
+    <h1>Panel de regalos</h1>
+    <form id="loginForm">
+      <label>Usuario <input id="usr" autocomplete="username" required></label>
+      <label>Contraseña <input id="pwd" type="password" autocomplete="current-password" required></label>
+      <button class="btn" type="submit">Entrar</button>
+      <p id="loginError" class="error" hidden>Usuario o contraseña incorrectos.</p>
+    </form>
+  </section>
+
+  <section id="app" hidden>
+    <h1>Panel de regalos ❤️</h1>
+    <div class="barra-acciones">
+      <button id="descargar" class="btn">Descargar regalos.js actualizado</button>
+      <button id="descartar" class="btn sec">Descartar borrador</button>
+      <a class="btn sec" href="index.html" target="_blank">Ver calendario</a>
+      <button id="salir" class="btn sec">Salir</button>
+    </div>
+    <p id="estado" class="estado"></p>
+    <div class="admin-grid">
+      <ol id="lista" class="lista"></ol>
+      <div class="panel" id="editor">
+        <h2 id="editTitulo"></h2>
+        <label>Título <input id="fTitulo"></label>
+        <label>Tipo de regalo <select id="fTipo"></select></label>
+        <label><span id="fContenidoLbl">Contenido</span> <textarea id="fContenido" rows="7"></textarea></label>
+        <small id="ayuda" class="ayuda"></small>
+        <label>Mensaje adicional (opcional) <textarea id="fMensaje" rows="3"></textarea></label>
+        <label>Fecha de desbloqueo <input id="fFecha" type="date"></label>
+        <button id="restaurar" class="btn sec">Restaurar este día al original</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="js/regalos.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

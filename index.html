@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un diciembre para ti ❤️</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="nieve" aria-hidden="true"></div>
+<main>
+  <header>
+    <h1>Un diciembre para ti ❤️</h1>
+    <p class="sub">24 pequeñas sorpresas para recordarte lo especial que eres</p>
+    <div class="progreso">
+      <div class="barra"><span id="barra"></span></div>
+      <small id="progresoTxt"></small>
+    </div>
+  </header>
+  <section id="calendario" class="grid" aria-label="Calendario de Adviento"></section>
+  <footer>Hecho con mucho cariño, solo para ti</footer>
+</main>
+<div id="modal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button id="cerrar" class="cerrar" aria-label="Cerrar">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="js/regalos.js"></script>
+<script src="js/calendar.js"></script>
+</body>
+</html>
