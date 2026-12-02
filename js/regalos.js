@@ -5,16 +5,16 @@ const REGALOS = [
     "dia": 1,
     "titulo": "Empieza diciembre",
     "tipo": "carta",
-    "contenido": "Hoy empieza diciembre y quise empezarlo contigo, aunque sea así, con una página hecha a mano.\n\nCada día vas a encontrar una sorpresa pequeña: palabras, recuerdos, vales y alguna cosita más. Nada del otro mundo, pero todas llevan un pedacito de lo que siento por ti.\n\nGracias por ser mi lugar favorito. Feliz primero de diciembre ❤️",
+    "contenido": "Hoy empieza diciembre y quise empezarlo contigo, aunque sea así, con una página hecha a mano.\nCada día vas a encontrar una sorpresa pequeña: palabras, recuerdos, vales y alguna cosita más. Nada del otro mundo, pero todas llevan un pedacito de lo que siento por ti.\n\nGracias por ser mi lugar favorito. Feliz primero de diciembre ❤️",
     "mensaje": "Ábrelas una por día, ¡no vale hacer trampa! 😉",
     "fecha": "2026-12-01"
   },
   {
     "dia": 2,
-    "titulo": "Una razón por la que te quiero",
-    "tipo": "carta",
-    "contenido": "Me encanta cómo te ríes cuando algo te da risa de verdad, esa risa que no puedes controlar. Con ella se me arregla el día, aunque haya sido un desastre.\n\nEsa es solo una razón. Tengo muchas más guardadas.",
-    "mensaje": "Mañana viene otra 💗",
+    "titulo": "Un mensaje de alguien muy especial!!",
+    "tipo": "foto",
+    "contenido": "assets/images/dia04.jpeg",
+    "mensaje": "Mami!!!, tambien queria participar en el adviento, te amo muchito!!",
     "fecha": "2026-12-02"
   },
   {
@@ -22,30 +22,30 @@ const REGALOS = [
     "titulo": "Vale por un abrazo largo",
     "tipo": "cupon",
     "contenido": "VALE POR\nUn abrazo de esos largos, sin prisa, hasta que se te quite el cansancio.\nCanjeable cuando quieras y donde quieras.",
-    "mensaje": "Este vale no vence nunca.",
+    "mensaje": "Este vale vence antes de acabar el dia!!",
     "fecha": "2026-12-03"
   },
   {
     "dia": 4,
-    "titulo": "Para cuando me extrañes",
-    "tipo": "carta",
-    "contenido": "Si hoy me extrañas, cierra los ojos y piensa en lo último que nos hizo reír. Ahí estoy.\n\nY si no alcanza, escríbeme. Siempre voy a tener un ratico para ti.",
-    "mensaje": "",
+    "titulo": "Una cancion para ti ",
+    "tipo": "enlace",
+    "contenido": "https://www.youtube.com/watch?v=xJ3hVYq68nc",
+    "mensaje": "Amor de mi vida, cada vez que escucho esta hermosa cancion me recuerda a ti, no hay nada mas bonito en mi vida que nuestro amor, sueño cada momento en hacerte feliz, siempre. Gracias por ser mi amor de primavera, por enseñarme lo lindo que es el amor, por mostrarme tu alma y corazon, espero que nunca dejes de ser tu, tienes una esencia unica, te amo mi corazon!",
     "fecha": "2026-12-04"
   },
   {
     "dia": 5,
-    "titulo": "Vale por una noche de película",
+    "titulo": "Vale por un helado",
     "tipo": "cupon",
-    "contenido": "VALE POR\nUna noche de película en casa: tú eliges la película, yo pongo el chocolate caliente y las cobijas.\nCanjeable cuando tú quieras.",
+    "contenido": "VALE POR\nUn delicioso helado en la rochela!!, espero no estes pasando demasiado calor mi amor",
     "mensaje": "Prometo no quedarme dormido a la mitad 😅",
     "fecha": "2026-12-05"
   },
   {
     "dia": 6,
-    "titulo": "Sorpresa del día 6",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Mi Teli, mi lugar favorito",
+    "tipo": "audio",
+    "contenido": "assets/audio/dia06.mp3",
     "mensaje": "",
     "fecha": "2026-12-06"
   },
