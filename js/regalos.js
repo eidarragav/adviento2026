@@ -59,10 +59,10 @@ const REGALOS = [
   },
   {
     "dia": 8,
-    "titulo": "Sorpresa del día 8",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Un mensajito de alguien que te ama demasiado!",
+    "tipo": "audio",
+    "contenido": "assets/audio/dia08.mp3",
+    "mensaje": "Te amo mi amor, es hermoso ver tanto amor",
     "fecha": "2026-12-08"
   },
   {
