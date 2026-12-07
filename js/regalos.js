@@ -51,10 +51,10 @@ const REGALOS = [
   },
   {
     "dia": 7,
-    "titulo": "Sorpresa del día 7",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Adivina y gana un alfajor!",
+    "tipo": "cupon",
+    "contenido": "Es tuyo, pero los demás lo usan más que tú. ¿Qué es?",
+    "mensaje": "Envia tu respuesta por Whatsapp!!!, no busques en Google!!",
     "fecha": "2026-12-07"
   },
   {
