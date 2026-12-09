@@ -67,10 +67,10 @@ const REGALOS = [
   },
   {
     "dia": 9,
-    "titulo": "Sorpresa del día 9",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Para mi amor, con todo mi cariño!",
+    "tipo": "foto",
+    "contenido": "assets/images/dia09.jpeg",
+    "mensaje": "Que hermoso es la vida junto a ti, nada me hace mas feliz en el mundo que saber que a mi lado tengo a la persona mas perfecta del mundo, no sabes lo mucho que te amo mi bebe precioso, estoy demasiado orgulloso de ti, siempre en mi tendras a tu fan numero 1!!!. Hoy puedes reclamar unos deliciosos Quipitos!!!",
     "fecha": "2026-12-09"
   },
   {
