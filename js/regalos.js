@@ -75,10 +75,10 @@ const REGALOS = [
   },
   {
     "dia": 10,
-    "titulo": "Sorpresa del día 10",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Condecoración especial",
+    "tipo": "foto",
+    "contenido": "assets/images/dia10.jpeg",
+    "mensaje": "Después de una evaluación muy rigurosa, el jurado (yo) decidió que te lo mereces. No hay apelaciones",
     "fecha": "2026-12-10"
   },
   {
