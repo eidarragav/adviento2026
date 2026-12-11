@@ -83,17 +83,17 @@ const REGALOS = [
   },
   {
     "dia": 11,
-    "titulo": "Sorpresa del día 11",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Es tiempo de cambiar",
+    "tipo": "cupon",
+    "contenido": "Valido por un corte de pelo con demasiado amor",
     "mensaje": "",
     "fecha": "2026-12-11"
   },
   {
     "dia": 12,
-    "titulo": "Sorpresa del día 12",
+    "titulo": "Un dia de cine en casa",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Los boletos seran repartidos en las horas de la tarde, no lo pierdas1",
     "mensaje": "",
     "fecha": "2026-12-12"
   },
@@ -147,9 +147,9 @@ const REGALOS = [
   },
   {
     "dia": 19,
-    "titulo": "Sorpresa del día 19",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Nuevas experiencias",
+    "tipo": "cupon",
+    "contenido": "Valido por una entrada a la final de la Copa Colombia, preparate, ponte hermosa!",
     "mensaje": "",
     "fecha": "2026-12-19"
   },
@@ -187,9 +187,9 @@ const REGALOS = [
   },
   {
     "dia": 24,
-    "titulo": "El regalo de Santa Claus 🎅",
+    "titulo": "El regalo final!!!",
     "tipo": "cupon",
-    "contenido": "VALE ESPECIAL DE NAVIDAD\nEste vale te da derecho a reclamar tu regalo de Santa Claus.\nMuéstrame esta pantalla y te lo entrego.",
+    "contenido": "Valido por reclamar tu regalito del 24, feliz navidad amor mio precioso, eres toda mi vida",
     "mensaje": "Santa dice que este año te portaste divinamente ✨",
     "fecha": "2026-12-24"
   }
