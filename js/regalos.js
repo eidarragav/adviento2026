@@ -99,25 +99,25 @@ const REGALOS = [
   },
   {
     "dia": 13,
-    "titulo": "Sorpresa del día 13",
+    "titulo": "Dia de Shopping!",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Este dia fue un excelente momento de compras, amor y heladito!!",
     "mensaje": "",
     "fecha": "2026-12-13"
   },
   {
     "dia": 14,
-    "titulo": "Sorpresa del día 14",
+    "titulo": "Chocolatina",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Un dulce para la persona que más dulce me hace la vida",
     "mensaje": "",
     "fecha": "2026-12-14"
   },
   {
     "dia": 15,
     "titulo": "Sorpresa del día 15",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "tipo": "cupon",
+    "contenido": "Vale por grabar un hermoso cover juntos, escribeme y decidimos nuestros dias de ensayo",
     "mensaje": "",
     "fecha": "2026-12-15"
   },
