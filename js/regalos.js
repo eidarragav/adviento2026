@@ -3,11 +3,11 @@
 const REGALOS = [
   {
     "dia": 1,
-    "titulo": "Empieza diciembre",
-    "tipo": "carta",
-    "contenido": "Hoy empieza diciembre y quise empezarlo contigo, aunque sea así, con una página hecha a mano.\nCada día vas a encontrar una sorpresa pequeña: palabras, recuerdos, vales y alguna cosita más. Nada del otro mundo, pero todas llevan un pedacito de lo que siento por ti.\n\nGracias por ser mi lugar favorito. Feliz primero de diciembre ❤️",
-    "mensaje": "Ábrelas una por día, ¡no vale hacer trampa! 😉",
-    "fecha": "2026-12-01"
+    "titulo": "Sorpresa del día 15",
+    "tipo": "cupon",
+    "contenido": "Vale por grabar un hermoso cover juntos, escribeme y decidimos nuestros dias de ensayo",
+    "mensaje": "",
+    "fecha": "2026-12-15"
   },
   {
     "dia": 2,
@@ -115,7 +115,7 @@ const REGALOS = [
   },
   {
     "dia": 15,
-    "titulo": "Sorpresa del día 15",
+    "titulo": "Canto con mi amor",
     "tipo": "cupon",
     "contenido": "Vale por grabar un hermoso cover juntos, escribeme y decidimos nuestros dias de ensayo",
     "mensaje": "",
@@ -123,9 +123,9 @@ const REGALOS = [
   },
   {
     "dia": 16,
-    "titulo": "Sorpresa del día 16",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Tomemonos un cafe juntos",
+    "tipo": "cupon",
+    "contenido": "Que tal si disfrutamos de un rico cafe para los dos, una tarde de charla y muchos besitos mi bebe hermoso",
     "mensaje": "",
     "fecha": "2026-12-16"
   },
@@ -155,7 +155,7 @@ const REGALOS = [
   },
   {
     "dia": 20,
-    "titulo": "Sorpresa del día 20",
+    "titulo": "Día 20",
     "tipo": "carta",
     "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
     "mensaje": "",
