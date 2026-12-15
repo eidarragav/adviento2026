@@ -123,17 +123,17 @@ const REGALOS = [
   },
   {
     "dia": 16,
-    "titulo": "Tomemonos un cafe juntos",
-    "tipo": "cupon",
-    "contenido": "Que tal si disfrutamos de un rico cafe para los dos, una tarde de charla y muchos besitos mi bebe hermoso",
+    "titulo": "I love you, baby",
+    "tipo": "video",
+    "contenido": "assets/video/dia16.mp4",
     "mensaje": "",
     "fecha": "2026-12-16"
   },
   {
     "dia": 17,
-    "titulo": "Sorpresa del día 17",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Tomemonos un cafe juntos",
+    "tipo": "cupon",
+    "contenido": "Que tal si disfrutamos de un rico cafe para los dos, una tarde de charla y muchos besitos mi bebe hermoso",
     "mensaje": "",
     "fecha": "2026-12-17"
   },
