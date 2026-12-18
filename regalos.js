@@ -3,11 +3,11 @@
 const REGALOS = [
   {
     "dia": 1,
-    "titulo": "Empieza diciembre",
-    "tipo": "carta",
-    "contenido": "Hoy empieza diciembre y quise empezarlo contigo, aunque sea así, con una página hecha a mano.\nCada día vas a encontrar una sorpresa pequeña: palabras, recuerdos, vales y alguna cosita más. Nada del otro mundo, pero todas llevan un pedacito de lo que siento por ti.\n\nGracias por ser mi lugar favorito. Feliz primero de diciembre ❤️",
-    "mensaje": "Ábrelas una por día, ¡no vale hacer trampa! 😉",
-    "fecha": "2026-12-01"
+    "titulo": "Sorpresa del día 15",
+    "tipo": "cupon",
+    "contenido": "Vale por grabar un hermoso cover juntos, escribeme y decidimos nuestros dias de ensayo",
+    "mensaje": "",
+    "fecha": "2026-12-15"
   },
   {
     "dia": 2,
@@ -59,103 +59,103 @@ const REGALOS = [
   },
   {
     "dia": 8,
-    "titulo": "Sorpresa del día 8",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Un mensajito de alguien que te ama demasiado!",
+    "tipo": "audio",
+    "contenido": "assets/audio/dia08.mp3",
+    "mensaje": "Te amo mi amor, es hermoso ver tanto amor",
     "fecha": "2026-12-08"
   },
   {
     "dia": 9,
-    "titulo": "Sorpresa del día 9",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Para mi amor, con todo mi cariño!",
+    "tipo": "foto",
+    "contenido": "assets/images/dia09.jpeg",
+    "mensaje": "Que hermoso es la vida junto a ti, nada me hace mas feliz en el mundo que saber que a mi lado tengo a la persona mas perfecta del mundo, no sabes lo mucho que te amo mi bebe precioso, estoy demasiado orgulloso de ti, siempre en mi tendras a tu fan numero 1!!!. Hoy puedes reclamar unos deliciosos Quipitos!!!",
     "fecha": "2026-12-09"
   },
   {
     "dia": 10,
-    "titulo": "Sorpresa del día 10",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Condecoración especial",
+    "tipo": "foto",
+    "contenido": "assets/images/dia10.jpeg",
+    "mensaje": "Después de una evaluación muy rigurosa, el jurado (yo) decidió que te lo mereces. No hay apelaciones",
     "fecha": "2026-12-10"
   },
   {
     "dia": 11,
-    "titulo": "Sorpresa del día 11",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Es tiempo de cambiar",
+    "tipo": "cupon",
+    "contenido": "Valido por un corte de pelo con demasiado amor",
     "mensaje": "",
     "fecha": "2026-12-11"
   },
   {
     "dia": 12,
-    "titulo": "Sorpresa del día 12",
+    "titulo": "Un dia de cine en casa",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Los boletos seran repartidos en las horas de la tarde, no lo pierdas1",
     "mensaje": "",
     "fecha": "2026-12-12"
   },
   {
     "dia": 13,
-    "titulo": "Sorpresa del día 13",
+    "titulo": "Dia de Shopping!",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Este dia fue un excelente momento de compras, amor y heladito!!",
     "mensaje": "",
     "fecha": "2026-12-13"
   },
   {
     "dia": 14,
-    "titulo": "Sorpresa del día 14",
+    "titulo": "Chocolatina",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Un dulce para la persona que más dulce me hace la vida",
     "mensaje": "",
     "fecha": "2026-12-14"
   },
   {
     "dia": 15,
-    "titulo": "Sorpresa del día 15",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Canto con mi amor",
+    "tipo": "cupon",
+    "contenido": "Vale por grabar un hermoso cover juntos, escribeme y decidimos nuestros dias de ensayo",
     "mensaje": "",
     "fecha": "2026-12-15"
   },
   {
     "dia": 16,
-    "titulo": "Sorpresa del día 16",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "I love you, baby",
+    "tipo": "video",
+    "contenido": "assets/video/dia16.mp4",
     "mensaje": "",
     "fecha": "2026-12-16"
   },
   {
     "dia": 17,
-    "titulo": "Sorpresa del día 17",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Tomemonos un cafe juntos",
+    "tipo": "cupon",
+    "contenido": "Que tal si disfrutamos de un rico cafe para los dos, una tarde de charla y muchos besitos mi bebe hermoso",
     "mensaje": "",
     "fecha": "2026-12-17"
   },
   {
     "dia": 18,
-    "titulo": "Sorpresa del día 18",
+    "titulo": "Para cuando estes triste",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Si estás leyendo esto, es porque hoy no fue un buen día o porque estas viendo tu calendario de adviento!, Lo siento, y ojalá pudiera estar ahí contigo abrazandote todo momento\n\nQuiero que recuerdes tres cosas. Primero, que estar triste no te hace menos fuerte, solo te hace humana. Segundo, que este día malo no se queda para siempre, aunque ahora lo parezca. Y tercero, que no tienes que poder con todo sola, porque yo estoy contigo.\n\nRespira hondo, toma agua y, si quieres, escríbeme. No tienes que explicarme nada. Con un te necesito me basta.\n\nRecuerda quien eres, a nivel personal tienes un carisma que nunca me deja de sorprender, como amiga eres la mejor de todas, dando siempre lo mejor de ti para los demas, se que situaciones por las que pasan te ponen triste, pero como lo decia arriba, nucna te sientas menos por estarlo\n\nDemuestrale a la vida que por mas golpes que pueda darte, siempre vas a estar de pie, te amo demasiado mi amor",
     "mensaje": "",
     "fecha": "2026-12-18"
   },
   {
     "dia": 19,
-    "titulo": "Sorpresa del día 19",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Nuevas experiencias",
+    "tipo": "cupon",
+    "contenido": "Valido por una entrada a la final de la Copa Colombia, preparate, ponte hermosa!",
     "mensaje": "",
     "fecha": "2026-12-19"
   },
   {
     "dia": 20,
-    "titulo": "Sorpresa del día 20",
+    "titulo": "Día 20",
     "tipo": "carta",
     "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
     "mensaje": "",
@@ -187,9 +187,9 @@ const REGALOS = [
   },
   {
     "dia": 24,
-    "titulo": "El regalo de Santa Claus 🎅",
+    "titulo": "El regalo final!!!",
     "tipo": "cupon",
-    "contenido": "VALE ESPECIAL DE NAVIDAD\nEste vale te da derecho a reclamar tu regalo de Santa Claus.\nMuéstrame esta pantalla y te lo entrego.",
+    "contenido": "Valido por reclamar tu regalito del 24, feliz navidad amor mio precioso, eres toda mi vida",
     "mensaje": "Santa dice que este año te portaste divinamente ✨",
     "fecha": "2026-12-24"
   }
