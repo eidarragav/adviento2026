@@ -139,9 +139,9 @@ const REGALOS = [
   },
   {
     "dia": 18,
-    "titulo": "Sorpresa del día 18",
+    "titulo": "Para cuando estes triste",
     "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "contenido": "Si estás leyendo esto, es porque hoy no fue un buen día o porque estas viendo tu calendario de adviento!, Lo siento, y ojalá pudiera estar ahí contigo abrazandote todo momento\n\nQuiero que recuerdes tres cosas. Primero, que estar triste no te hace menos fuerte, solo te hace humana. Segundo, que este día malo no se queda para siempre, aunque ahora lo parezca. Y tercero, que no tienes que poder con todo sola, porque yo estoy contigo.\n\nRespira hondo, toma agua y, si quieres, escríbeme. No tienes que explicarme nada. Con un te necesito me basta.\n\nRecuerda quien eres, a nivel personal tienes un carisma que nunca me deja de sorprender, como amiga eres la mejor de todas, dando siempre lo mejor de ti para los demas, se que situaciones por las que pasan te ponen triste, pero como lo decia arriba, nucna te sientas menos por estarlo\n\nDemuestrale a la vida que por mas golpes que pueda darte, siempre vas a estar de pie, te amo demasiado mi amor",
     "mensaje": "",
     "fecha": "2026-12-18"
   },
@@ -155,10 +155,10 @@ const REGALOS = [
   },
   {
     "dia": 20,
-    "titulo": "Día 20",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Un heladito para el carlo",
+    "tipo": "cupon",
+    "contenido": "Nada es mas rico que un helado y mas con mi amor precioso, vale por un heladito en la vaca lola!",
+    "mensaje": "TE AMOOOO ",
     "fecha": "2026-12-20"
   },
   {
