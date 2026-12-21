@@ -3,11 +3,11 @@
 const REGALOS = [
   {
     "dia": 1,
-    "titulo": "Sorpresa del día 15",
+    "titulo": "Un heladito para el calor",
     "tipo": "cupon",
-    "contenido": "Vale por grabar un hermoso cover juntos, escribeme y decidimos nuestros dias de ensayo",
-    "mensaje": "",
-    "fecha": "2026-12-15"
+    "contenido": "Nada es mas rico que un helado y mas con mi amor precioso, vale por un heladito en la vaca lola!",
+    "mensaje": "TE AMOOOO ",
+    "fecha": "2026-12-20"
   },
   {
     "dia": 2,
@@ -163,10 +163,10 @@ const REGALOS = [
   },
   {
     "dia": 21,
-    "titulo": "Sorpresa del día 21",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
-    "mensaje": "",
+    "titulo": "Amarte se siente como el sol en un dia frio",
+    "tipo": "audio",
+    "contenido": "assets/audio/dia21.mp3",
+    "mensaje": "Con todo el amor, para mi amor",
     "fecha": "2026-12-21"
   },
   {
