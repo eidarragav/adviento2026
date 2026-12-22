@@ -171,9 +171,9 @@ const REGALOS = [
   },
   {
     "dia": 22,
-    "titulo": "Sorpresa del día 22",
-    "tipo": "carta",
-    "contenido": "Esta sorpresa todavía se está preparando con mucho cariño. Vuelve pronto 💌",
+    "titulo": "Que tal un poco de descanso!",
+    "tipo": "cupon",
+    "contenido": "Valido por una tarde de arrunchis y series con mi Teli hermosa preciosa de mi vida ",
     "mensaje": "",
     "fecha": "2026-12-22"
   },
